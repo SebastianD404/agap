@@ -1,0 +1,29 @@
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #111827;
+  background: #f6f5f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --page: #f6f5f0;
+  --pine: #0b3b36;
+  --ink: #111827;
+  --muted: #78807c;
+  --line: #e4e2da;
+  --emerald: #10b981;
+  --amber: #d97706;
+  --red: #dc2626;
+  --mono: 'JetBrains Mono', monospace;
+  --display: 'Space Grotesk', sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--page); }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible {
+  outline: 3px solid #6ee7b7;
+  outline-offset: 2px;
+}
+button:disabled { cursor: not-allowed; opacity: .6; }
+a { color: inherit; }
