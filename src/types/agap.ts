@@ -36,6 +36,7 @@ export interface BookingSlot {
   staff?: string
   status: BookingStatus
   recoveredByAgap?: boolean
+  source?: 'ai-messenger' | 'ai-call' | 'manual'
 }
 
 export interface PendingNewBookingAction {

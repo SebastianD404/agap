@@ -16,15 +16,15 @@ export const services: ServiceItem[] = [
 ]
 
 const bookingEntries: Omit<BookingSlot, 'endTime' | 'durationMinutes'>[] = [
-  { id: 'b-1', customer: 'Maria Santos', service: 'Classic Haircut', date: 'Mon, Nov 30', startTime: '09:00 AM', price: 250, staff: 'Ate Liza', status: 'Confirmed' },
-  { id: 'b-2', customer: 'Jun dela Cruz', service: 'Brazilian Blowout / Rebond', date: 'Mon, Nov 30', startTime: '10:00 AM', price: 1500, staff: 'Mika', status: 'Confirmed' },
-  { id: 'b-3', customer: 'Angel Ramos', service: 'Gel Manicure & Pedicure', date: 'Mon, Nov 30', startTime: '11:00 AM', price: 550, staff: 'Ate Liza', status: 'Pending' },
-  { id: 'b-4', customer: 'Clarissa Mendoza', service: 'Deep Cleansing Facial', date: 'Mon, Nov 30', startTime: '01:00 PM', price: 750, staff: 'Kaye', status: 'Confirmed' },
-  { id: 'b-5', customer: 'Paolo Bautista', service: 'Classic Haircut', date: 'Mon, Nov 30', startTime: '02:00 PM', price: 250, staff: 'Mika', status: 'Cancelled' },
-  { id: 'b-6', customer: 'Bea Fernandez', service: 'Gel Manicure & Pedicure', date: 'Tue, Dec 1', startTime: '10:30 AM', price: 550, staff: 'Ate Liza', status: 'Confirmed' },
-  { id: 'b-7', customer: 'Katrina Dizon', service: 'Brazilian Blowout / Rebond', date: 'Wed, Dec 2', startTime: '01:00 PM', price: 1500, staff: 'Mika', status: 'Pending' },
-  { id: 'b-8', customer: 'Mark Villanueva', service: 'Classic Haircut', date: 'Fri, Dec 4', startTime: '03:30 PM', price: 250, staff: 'Kaye', status: 'Confirmed' },
-  { id: 'b-9', customer: 'Trisha Ocampo', service: 'Deep Cleansing Facial', date: 'Sat, Dec 5', startTime: '11:00 AM', price: 750, staff: 'Ate Liza', status: 'Confirmed' },
+  { id: 'b-1', customer: 'Maria Santos', service: 'Classic Haircut', date: 'Mon, Nov 30', startTime: '09:00 AM', price: 250, staff: 'Ate Liza', status: 'Confirmed', recoveredByAgap: true, source: 'ai-messenger' },
+  { id: 'b-2', customer: 'Jun dela Cruz', service: 'Brazilian Blowout / Rebond', date: 'Mon, Nov 30', startTime: '10:00 AM', price: 1500, staff: 'Mika', status: 'Confirmed', recoveredByAgap: true, source: 'ai-call' },
+  { id: 'b-3', customer: 'Angel Ramos', service: 'Gel Manicure & Pedicure', date: 'Mon, Nov 30', startTime: '11:00 AM', price: 550, staff: 'Ate Liza', status: 'Pending', source: 'manual' },
+  { id: 'b-4', customer: 'Clarissa Mendoza', service: 'Deep Cleansing Facial', date: 'Mon, Nov 30', startTime: '01:00 PM', price: 750, staff: 'Kaye', status: 'Confirmed', recoveredByAgap: true, source: 'ai-messenger' },
+  { id: 'b-5', customer: 'Paolo Bautista', service: 'Classic Haircut', date: 'Mon, Nov 30', startTime: '02:00 PM', price: 250, staff: 'Mika', status: 'Cancelled', source: 'manual' },
+  { id: 'b-6', customer: 'Bea Fernandez', service: 'Gel Manicure & Pedicure', date: 'Tue, Dec 1', startTime: '10:30 AM', price: 550, staff: 'Ate Liza', status: 'Confirmed', recoveredByAgap: true, source: 'ai-messenger' },
+  { id: 'b-7', customer: 'Katrina Dizon', service: 'Brazilian Blowout / Rebond', date: 'Wed, Dec 2', startTime: '01:00 PM', price: 1500, staff: 'Mika', status: 'Pending', recoveredByAgap: true, source: 'ai-call' },
+  { id: 'b-8', customer: 'Mark Villanueva', service: 'Classic Haircut', date: 'Fri, Dec 4', startTime: '03:30 PM', price: 250, staff: 'Kaye', status: 'Confirmed', source: 'manual' },
+  { id: 'b-9', customer: 'Trisha Ocampo', service: 'Deep Cleansing Facial', date: 'Sat, Dec 5', startTime: '11:00 AM', price: 750, staff: 'Ate Liza', status: 'Confirmed', recoveredByAgap: true, source: 'ai-messenger' },
 ]
 
 export const bookings: BookingSlot[] = bookingEntries.map((booking) => {

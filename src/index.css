@@ -1,12 +1,12 @@
 :root {
   font-family: 'Inter', sans-serif;
   color: #111827;
-  background: #f6f5f0;
+  background: #fbfbf8;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  --page: #f6f5f0;
-  --pine: #0b3b36;
+  --page: #fbfbf8;
+  --pine: #0d3b34;
   --ink: #111827;
   --muted: #78807c;
   --line: #e4e2da;
